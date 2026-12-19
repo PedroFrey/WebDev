@@ -8,11 +8,14 @@
     // GIT CONFIGURATION
     // ============================================================
     
-    // Desabilitar auto-refresh e auto-fetch para economizar recursos
-    "git.autorefresh": false,
-    "git.autoFetch": false,
-    "git.fetchOnPull": false,
+    // Auto-fetch ativado - git fetch periodicamente
+    "git.autorefresh": true,
+    "git.autoFetch": true,
+    "git.fetchOnPull": true,
     "git.pullBeforeUpdate": false,
+    
+    // Intervalo de auto-fetch em segundos (300 = 5 minutos)
+    "git.autoFetchPeriod": 300,
     
     // ============================================================
     // GITHUB COPILOT CONFIGURATION
