@@ -103,8 +103,12 @@
         "**/*.egg-info/**": true
     },
     
-    // Desabilitar extensões desnecessárias
-    "extensions.ignoreRecommendations": false,
+    // Desabilitar recomendações de extensões
+    "extensions.ignoreRecommendations": true,
+    "extensions.showRecommendationsOnlyOnDemand": true,
+    
+    // Desabilitar extensão Python recomendada
+    "extensions.recommendations": ["ms-python.python"],
     
     // Limitar IntelliSense
     "python.analysis.typeCheckingMode": "off",
