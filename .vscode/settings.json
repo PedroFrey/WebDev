@@ -8,14 +8,11 @@
     // GIT CONFIGURATION
     // ============================================================
     
-    // Auto fetch periodicamente
-    "git.autorefresh": true,
-    "git.autoFetch": true,
-    "git.fetchOnPull": true,
-    "git.pullBeforeUpdate": true,
-    
-    // Intervalo de auto-fetch em segundos (default: 180s / 3min)
-    "git.autoFetchPeriod": 180,
+    // Desabilitar auto-refresh e auto-fetch para economizar recursos
+    "git.autorefresh": false,
+    "git.autoFetch": false,
+    "git.fetchOnPull": false,
+    "git.pullBeforeUpdate": false,
     
     // ============================================================
     // GITHUB COPILOT CONFIGURATION
@@ -74,5 +71,44 @@
     },
     "[html]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode"
-    }
+    },
+    
+    // ============================================================
+    // WORKSPACE TRUST CONFIGURATION
+    // ============================================================
+    
+    // Marcar esta pasta como confiável para o VS Code
+    "security.workspace.trust.enabled": true,
+    "security.workspace.trust.startupPrompt": "never",
+    
+    // ============================================================
+    // PERFORMANCE OPTIMIZATION
+    // ============================================================
+    
+    // Desabilitar telemetria para economizar recursos
+    "telemetry.telemetryLevel": "off",
+    
+    // Limitar watchers de arquivo
+    "files.watcherExclude": {
+        "**/.git/objects/**": true,
+        "**/.git/subtree-cache/**": true,
+        "**/node_modules/**": true,
+        "**/.pytest_cache/**": true,
+        "**/__pycache__/**": true,
+        "**/venv/**": true,
+        "**/.venv/**": true,
+        "**/dist/**": true,
+        "**/build/**": true,
+        "**/.egg-info/**": true,
+        "**/*.egg-info/**": true
+    },
+    
+    // Desabilitar extensões desnecessárias
+    "extensions.ignoreRecommendations": false,
+    
+    // Limitar IntelliSense
+    "python.analysis.typeCheckingMode": "off",
+    
+    // Desabilitar auto-save em projetos grandes
+    "files.autoSave": "onFocusChange"
 }
