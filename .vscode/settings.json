@@ -5,6 +5,19 @@
     ],
     
     // ============================================================
+    // GIT CONFIGURATION
+    // ============================================================
+    
+    // Auto fetch periodicamente
+    "git.autorefresh": true,
+    "git.autoFetch": true,
+    "git.fetchOnPull": true,
+    "git.pullBeforeUpdate": true,
+    
+    // Intervalo de auto-fetch em segundos (default: 180s / 3min)
+    "git.autoFetchPeriod": 180,
+    
+    // ============================================================
     // GITHUB COPILOT CONFIGURATION
     // ============================================================
     
