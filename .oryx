@@ -1,0 +1,5 @@
+[general]
+# Força Python 3.11 ao invés de 3.14
+# 3.11 tem wheels pré-compilados para todas as dependências
+# Evita compilação do zero que consome 100% CPU
+pythonVersion=3.11

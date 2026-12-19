@@ -7,10 +7,12 @@
 # ============================================================
 # STREAMLIT DASHBOARD (FirstWebViaStreamlit.py)
 # ============================================================
-streamlit==1.41.1
-pandas==2.3.1
-numpy==2.3.1
-matplotlib==3.10.3
+# NOTA: Usando versões estáveis com wheels pré-compilados
+# Evita compilação do zero que consome 100% CPU
+streamlit==1.40.0
+pandas==2.2.3
+numpy==1.26.4
+matplotlib==3.9.3
 seaborn==0.13.2
 
 # ============================================================

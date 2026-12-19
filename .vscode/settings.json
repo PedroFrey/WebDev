@@ -78,8 +78,7 @@
     // ============================================================
     
     // Marcar esta pasta como confiável para o VS Code
-    "security.workspace.trust.enabled": true,
-    "security.workspace.trust.startupPrompt": "never",
+    "security.workspace.trust.enabled": false,
     
     // ============================================================
     // PERFORMANCE OPTIMIZATION
