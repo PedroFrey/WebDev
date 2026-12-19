@@ -2,5 +2,64 @@
     "liveServer.settings.port": 5501,
     "python.analysis.extraPaths": [
         "./project_raci"
-    ]
+    ],
+    
+    // ============================================================
+    // GITHUB COPILOT CONFIGURATION
+    // ============================================================
+    
+    // Enable inline suggestions
+    "editor.inlineSuggest.enabled": true,
+    
+    // Copilot settings
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": false,
+        "markdown": false
+    },
+    
+    // Show Copilot suggestions on every keystroke
+    "github.copilot.advanced": {
+        "inlineSuggestionsCount": 10,
+        "inlineSuggestionsKeymap": "tab",
+        "debug": false
+    },
+    
+    // ============================================================
+    // PYTHON CONFIGURATION
+    // ============================================================
+    
+    // Python formatting and linting
+    "python.linting.enabled": true,
+    "python.formatting.provider": "black",
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.python",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit"
+        }
+    },
+    
+    // ============================================================
+    // EDITOR SETTINGS
+    // ============================================================
+    
+    "editor.fontSize": 14,
+    "editor.fontFamily": "Fira Code, 'Courier New', monospace",
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.wordWrap": "on",
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "ms-python.python",
+    
+    // ============================================================
+    // FILE ASSOCIATIONS
+    // ============================================================
+    
+    "[json]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    }
 }
